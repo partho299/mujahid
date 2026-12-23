@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="english">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MUJAHID  Store — everyday shopping made simple.">
+    <title>HUDAI Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip">Free delivery on orders over $1,000 <span> • </span> Easy returns</div>
+  <header class="header">
+    <a class="logo" href="#"><span class="logo-mark">M</span> MUJAHID<span>STORE</span></a>
+    <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"><button aria-label="Search">⌕</button></form>
+    <div class="header-actions"><button class="icon-btn" id="accountBtn" title="Account">♙</button><button class="cart-btn" id="cartOpen">Bag <span id="cartCount">0</span></button></div>
+  </header>
+  <nav class="nav"><a class="active" href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><p class="eyebrow">THE EVERYDAY EDIT</p><h1>Good finds.<br><em>Better living.</em></h1><p>Discover useful essentials and everyday favourites, all in one place.</p><a class="primary-btn" href="#shop">Shop collection <span>↗</span></a><div class="hero-note">Thoughtful picks · Simple shopping · Great value</div></div>
+      <div class="hero-art"><div class="hero-circle"></div><div class="hero-card card-one"><span>NEW ARRIVALS</span><strong>Find your<br>next favourite.</strong><small>ANPA / 2026</small></div><div class="hero-card card-two"><div class="mini-bag">A</div><b>Everyday<br>essentials</b><small>MADE FOR YOU</small></div><div class="hero-sticker">GOOD<br>CHOICE<br>✳</div></div>
+    </section>
+
+    <section class="benefits"><div><b>01</b><span><strong>Secure shopping</strong><small>Your details stay protected</small></span></div><div><b>02</b><span><strong>Quick delivery</strong><small>Across Bangladesh</small></span></div><div><b>03</b><span><strong>Easy support</strong><small>We're here to help</small></span></div></section>
+
+    <section class="section" id="categories"><div class="section-head"><div><p class="eyebrow">BROWSE YOUR WAY</p><h2>Shop by category</h2></div><p>Explore a collection made for<br>your everyday needs.</p></div><div class="category-grid"><button class="category" data-category="Electronics"><span class="cat-icon">⌁</span><b>Electronics</b><small>Tech & accessories</small></button><button class="category" data-category="Fashion"><span class="cat-icon">◇</span><b>Fashion</b><small>Style essentials</small></button><button class="category" data-category="Home"><span class="cat-icon">⌂</span><b>Home & living</b><small>Make it yours</small></button><button class="category" data-category="Accessories"><span class="cat-icon">✳</span><b>Accessories</b><small>Little extras</small></button></div></section>
+
+    <section class="section shop-section" id="shop"><div class="section-head"><div><p class="eyebrow">THE ANPA SELECTION</p><h2>Popular products</h2></div><div class="shop-controls"><select id="categoryFilter" aria-label="Filter category"><option value="All">All categories</option><option>Electronics</option><option>Fashion</option><option>Home</option><option>Accessories</option></select><select id="sortFilter" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div><div class="product-grid" id="productGrid"></div></section>
+
+    <section class="promo" id="about"><div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Shopping should<br>feel <em>easy.</em></h2><p>ANPA Store brings together practical products, clear prices and a smooth shopping experience. Find something useful, add it to your bag and shop with confidence.</p><a href="#shop" class="text-link">Explore the store ↗</a></div><div class="promo-art"><div class="promo-ring"></div><div class="promo-label">ANPA<br>STORE<br><span>EST. 2026</span></div></div></section>
+
+    <section class="newsletter"><div><p class="eyebrow">STAY IN THE LOOP</p><h2>Good things, delivered.</h2><p>Get updates on new arrivals and special offers.</p></div><form id="newsletterForm"><input type="email" placeholder="Your email address" required><button class="primary-btn">Subscribe ↗</button></form></section>
+  </main>
+
+  <footer id="contact"><a class="logo" href="#"><span class="logo-mark">A</span> ANPA<span>STORE</span></a><p>Everyday shopping, made simple.</p><div class="footer-links"><a href="#shop">Shop</a><a href="#about">About</a><a href="mailto:hello@anpastore.com">Email us</a></div><small>© 2026 ANPA Store. Demo storefront.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart"><div class="drawer-head"><h2>Your bag <span id="drawerCount">(0)</span></h2><button id="cartClose" class="close-btn">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">৳0</strong></div><p>Delivery charge will be confirmed at checkout.</p><button class="primary-btn checkout-btn" id="checkoutBtn">Continue to checkout ↗</button></div></aside>
+
+  <dialog id="checkoutDialog"><form method="dialog" id="checkoutForm"><button class="close-btn dialog-close" value="cancel">×</button><p class="eyebrow">ALMOST THERE</p><h2>Checkout details</h2><p class="dialog-hint">Demo checkout — no real payment will be processed.</p><label>Full name<input name="name" required placeholder="Your name"></label><label>Phone number<input name="phone" required type="tel" placeholder="01XXXXXXXXX" pattern="01[0-9]{9}"></label><label>Delivery address<textarea name="address" required placeholder="House, road, area, district"></textarea></label><label>Payment method<select name="payment"><option>Cash on delivery</option><option>Mobile banking (demo)</option></select></label><button class="primary-btn" type="submit">Place demo order ↗</button></form></dialog>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
